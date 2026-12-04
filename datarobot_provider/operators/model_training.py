@@ -310,4 +310,4 @@ class ScoreBacktestsModelOperator(CrossValidateModelOperator):
         model = dr.DatetimeModel.get(self.project_id, self.model_id)
         job = model.score_backtests()
 
-        return job.id
+        return job.id  # type: ignore[return-value]
