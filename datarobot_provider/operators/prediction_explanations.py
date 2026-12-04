@@ -66,7 +66,7 @@ class PredictionExplanationsInitializationOperator(BaseDatarobotOperator):
             f"Triggered prediction explanations initialization of a model, job_id={pei_job.id}"
         )
 
-        return pei_job.id
+        return pei_job.id  # type: ignore[return-value]
 
 
 class ComputePredictionExplanationsOperator(BaseDatarobotOperator):
@@ -129,4 +129,4 @@ class ComputePredictionExplanationsOperator(BaseDatarobotOperator):
             f"Triggered prediction explanations for the specified dataset, job_id={pe_job.id}"
         )
 
-        return pe_job.id
+        return pe_job.id  # type: ignore[return-value]
